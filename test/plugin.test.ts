@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { join } from 'node:path'
 import test from 'node:test'
 
-import { createTestContext, readManifest, runReply, runResolveUrl, runThread, runThreadList } from 'siki-site-plugin-sdk/testing'
+import { createTestContext, readManifest, runReply, runResolveUrl, runThread, runThreadList } from '@romtenma/siki-site-plugin-sdk/testing'
 import plugin, { bodyHtml, boardTitle, BOARD_PAGES, siteError, toSiteAnchors } from '../src/index'
 
 // Pages are built here in the markup of hostlove.com (December 2026) rather than copied,

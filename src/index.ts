@@ -21,7 +21,7 @@
 import type {
   BoardInfo, BoardRef, Post, PostContext, PostDraft, PostResult, SiteContext, SitePlugin, SiteRef,
   ThreadFetchOptions, ThreadPage, ThreadRef, ThreadRow,
-} from 'siki-site-plugin-sdk'
+} from '@romtenma/siki-site-plugin-sdk'
 
 export const DOMAIN = 'hostlove.com'
 export const NEWS_HOST = `news.${DOMAIN}`
